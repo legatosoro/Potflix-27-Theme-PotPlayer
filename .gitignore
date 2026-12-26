@@ -1,0 +1,14 @@
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Backups and temporary files
+*.bak
+*.tmp
+*~
+
+# Release packages
+*.zip
+*.rar
+*.7z
